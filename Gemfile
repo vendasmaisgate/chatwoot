@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-ruby '3.4.4'
+ruby '~> 3.4.0'
 
 ##-- base gems for rails --##
 gem 'rack-cors', '2.0.0', require: 'rack/cors'
@@ -44,6 +44,8 @@ gem 'down'
 gem 'gmail_xoauth'
 # Lock net-smtp to 0.3.4 to avoid issues with gmail_xoauth2
 gem 'net-smtp',  '~> 0.3.4'
+# Postmark HTTPS API delivery
+gem 'postmark-rails'
 # Prevent CSV injection
 gem 'csv-safe'
 
