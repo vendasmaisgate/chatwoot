@@ -440,6 +440,20 @@ Rails.application.routes.draw do
             end
           end
         end
+
+        namespace :v2 do
+          resources :accounts, only: [] do
+            resource :billing, only: [] do
+              get :credit_grants
+              get :pricing_plans
+              get :topup_options
+              post :topup
+              post :subscribe
+              post :cancel_subscription
+              post :change_pricing_plan
+            end
+          end
+        end
       end
 
       post 'webhooks/stripe', to: 'webhooks/stripe#process_payload'
